@@ -52,4 +52,11 @@ program crash - prevented using try, except
 2. navigate to the project folder - cd project name
 3. run the application - python app.py
 
+# conclusion
+this student manager fulfills demonstrating
+clear folder structure
+modular code
+meaningful commit history
+error handling
+
 
